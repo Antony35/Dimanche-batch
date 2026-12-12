@@ -38,13 +38,13 @@
   "overrides": {
     "@grpc/grpc-js": "^1.14.6",
     "archiver-utils": {
-      "glob": "^13.0.6"
+      "glob": "^14.0.0"
     },
     "exegesis": {
-      "glob": "^13.0.6"
+      "glob": "^14.0.0"
     },
     "firebase-tools": {
-      "glob": "^13.0.6",
+      "glob": "^14.0.0",
       "@google-cloud/pubsub": "^6.3.0"
     },
     "gaxios": {
@@ -54,7 +54,7 @@
       "basic-ftp": "^6.2.3"
     },
     "rimraf": {
-      "glob": "^13.0.6"
+      "glob": "^14.0.0"
     },
     "xcode": {
       "uuid": "^11.1.1"
